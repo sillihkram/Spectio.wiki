@@ -1,4 +1,4 @@
-![Spectio](https://github.com/sillihkram/spectio/blob/master/logo/spectio-logo-00.png?raw=true)
+![Spectio](https://github.com/sillihkram/Spectio/blob/master/spectio-logo-00.png?raw=true)
 
 ### prerequisites:
 * dnf install aide
